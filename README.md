@@ -72,12 +72,12 @@ The data flow spans three major layers:
 ## Software & Technology Stack
 
 - **On-Device OS:** Raspberry Pi OS (64-bit Lite)
-- **Programming Languages:** Python, C/C++
+- **Programming Languages:** Python
 - **Edge Frameworks:** OpenCV, PyTTSx3 / Espeak, gTTS, edge audio feedback
 - **Remote Server:** Python, OpenCV, Face Recognition (dlib/InsightFace), YOLO, Tesseract OCR / EasyOCR, PyTorch
 - **Tunneling & Communication:** ngrok / SSH Tunneling, WebSocket / gRPC protocol
-- **Backend & Mobile:** Cloud database (Firebase / MQTT), mobile companion application (Flutter / React Native)
-
+- **Backend & Mobile:** Cloud database (Firebase / MQTT), mobile companion application (Flutter)
+- **3D Modelling:** Autodesk Fusion 360
 ---
 
 
