@@ -13,10 +13,8 @@ An intelligent, 3D-printed wearable assistive platform designed to enhance indep
 - [Hardware Components](#hardware-components)
 - [Software & Technology Stack](#software--technology-stack)
 - [How It Works](#how-it-works)
-- [Setup & Installation](#setup--installation)
 - [Guardian Companion Mobile App](#guardian-companion-mobile-app)
 - [Future Scope](#future-scope)
-- [License](#license)
 
 ---
 
@@ -57,7 +55,7 @@ The data flow spans three major layers:
 
 ## Hardware Components
 
-![Hardware Components Stack](docs/images/hardware-stack.jpg)
+![Hardware Components Stack]
 
 | Component | Specification | Function / Role |
 | :--- | :--- | :--- |
