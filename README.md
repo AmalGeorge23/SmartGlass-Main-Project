@@ -55,7 +55,6 @@ The data flow spans three major layers:
 
 ## Hardware Components
 
-![Hardware Components Stack]
 
 | Component | Specification | Function / Role |
 | :--- | :--- | :--- |
@@ -80,4 +79,7 @@ The data flow spans three major layers:
 - **3D Modelling:** Autodesk Fusion 360
 ---
 
-
+## Future Scope
+- [ ] Design a custom PCB shield to reduce wiring bulk
+- [ ] Integrate quantized on-device models for offline obstacle detection
+- [ ] Add multi-language text-to-speech support
