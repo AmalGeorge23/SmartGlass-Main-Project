@@ -82,5 +82,4 @@ The data flow spans three major layers:
 
 ---
 
-sudo raspi-config
-# Enable I2C, Serial Port (UART), and Camera Interface
+
