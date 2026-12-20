@@ -1,6 +1,6 @@
 # AI-Powered Smart Glass for the Visually Impaired
 
-![AI-Powered Smart Glass Overview Banner](docs/images/smart-glass-banner.jpg)
+![AI-Powered Smart Glass Overview Banner](/smart-glass-banner.png)
 
 An intelligent, 3D-printed wearable assistive platform designed to enhance independence, safety, and well-being for visually impaired individuals. By combining edge-level processing with remote server offloading, the system delivers real-time environmental awareness, reading assistance, health monitoring, and guardian-linked location tracking.
 
@@ -46,7 +46,7 @@ This project addresses these challenges with a lightweight **Smart Glass** platf
 
 ## System Architecture
 
-![System Architecture & Data Flow](docs/images/system-architecture.jpg)
+![System Architecture & Data Flow](/system-architecture.jpeg)
 
 The data flow spans three major layers:
 1. **Wearable Edge:** Captures visual feed, voice input, health vitals, and GNSS coordinates; processes critical local audio alerts.
